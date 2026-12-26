@@ -16,4 +16,4 @@ Saya seorang IT enthusiast yang gemar membangun infrastruktur jaringan dan menge
 ### 📫 How to reach me
 * Website: [sainzlab.my.id](https://sainzlab.my.id)
 * Website: [mfazli.sainzlab.id](https://mfazli.sainzlab.id)
-* Email: muhammadfazli@sainzcloud.my.id
+* Email: muhammadfazli@sainzlab.id
